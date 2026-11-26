@@ -1,0 +1,4 @@
+# Lets the club website (leoclubofmcr.com) read this calendar so its "Follow the pawprints" trail shows the same events.
+# It only allows reading; editing still works the same way as before.
+/*
+  Access-Control-Allow-Origin: *
